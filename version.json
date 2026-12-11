@@ -1,0 +1,11 @@
+{
+  "releases": [
+    {
+      "version": "1.1.331",
+      "date": "2026-12-11",
+      "notes": [
+        "在 docs/github-scholar-agent-lite 提取独立命令行核心源码，提供无凭据配置、示例技能和 GitHub 发布说明，排除个人与运行数据。"
+      ]
+    }
+  ]
+}
