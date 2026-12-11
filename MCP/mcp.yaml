@@ -1,0 +1,2 @@
+# Add Streamable HTTP servers here. No remote service is enabled by default.
+servers: []
